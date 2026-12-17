@@ -1,0 +1,11 @@
+# Local browser/test artifacts
+.playwright-mcp/
+
+# Sensitive local database backup
+2 DB Files/REFERRALS_DB.bak
+
+# Visual Studio user-specific settings
+*.suo
+
+# Windows Explorer thumbnail caches
+Thumbs.db
