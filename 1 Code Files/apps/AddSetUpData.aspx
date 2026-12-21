@@ -1,4 +1,4 @@
-<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" 
+﻿<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" 
 
 AutoEventWireup="true" CodeFile="AddSetUpData.aspx.cs" Inherits="AddSetUp" 
 Title="Add SetUp" 
@@ -79,7 +79,10 @@ EnableEventValidation ="false" %>
         </tr>
     </table>
 
- <ajaxToolkit:ToolkitScriptManager runat="Server" EnablePartialRendering="true" ID="ScriptManager1" />
+ <%-- UPGRADE NOTE (.NET 2.0 -> .NET 4.8): Replaced ajaxToolkit:ToolkitScriptManager with standard asp:ScriptManager for .NET 4.8. --%>
+
+
+ <asp:ScriptManager runat="Server" EnablePartialRendering="true" ID="ScriptManager1" />
     &nbsp;
     <br />
     
@@ -103,6 +106,7 @@ EnableEventValidation ="false" %>
  
 
 </asp:Content>
+
 
 
 

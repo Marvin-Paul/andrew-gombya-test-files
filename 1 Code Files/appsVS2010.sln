@@ -1,9 +1,10 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Visual Studio 2010
+# UPGRADE NOTE (.NET 2.0 -> .NET 4.8): Target framework retargeted for ASP.NET 4.8 runtime.
 Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "apps", "apps\", "{C777063C-3CA6-4877-9650-15F8A14842F2}"
 	ProjectSection(WebsiteProperties) = preProject
-		TargetFrameworkMoniker = ".NETFramework,Version%3Dv2.0"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
 		Debug.AspNetCompiler.VirtualPath = "/apps"
 		Debug.AspNetCompiler.PhysicalPath = "apps\"
 		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\apps\"

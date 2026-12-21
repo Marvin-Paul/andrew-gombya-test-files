@@ -8,6 +8,7 @@ Inherits="AddReferral"
 UICulture="auto"  
 EnableEventValidation ="false" %>
 
+ <%-- UPGRADE NOTE (.NET 2.0 -> .NET 4.8): AjaxControlToolkit reference kept/expected for CalendarExtender; install a .NET 4.x-compatible AjaxControlToolkit package/version for this site. --%>
  <%@ Register 
  Assembly="AjaxControlToolkit" 
  Namespace="AjaxControlToolkit" 
@@ -18,7 +19,8 @@ EnableEventValidation ="false" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
 
-   <ajaxToolkit:ToolkitScriptManager runat="Server" EnableScriptGlobalization="true"
+   <%-- UPGRADE NOTE (.NET 2.0 -> .NET 4.8): Replaced ajaxToolkit:ToolkitScriptManager (ASP.NET AJAX 1.0 / old AjaxControlToolkit) with standard asp:ScriptManager for .NET 4.8. --%>
+   <asp:ScriptManager runat="Server" EnableScriptGlobalization="true"
         EnableScriptLocalization="true" ID="ScriptManager1" />
 
 <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
@@ -174,6 +176,7 @@ EnableEventValidation ="false" %>
     </table>
 
 </asp:Content>
+
 
 
 

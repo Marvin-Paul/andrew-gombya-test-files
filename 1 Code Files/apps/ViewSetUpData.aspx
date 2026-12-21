@@ -1,4 +1,4 @@
-<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" 
+﻿<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" 
 CodeFile="ViewSetUpData.aspx.cs" Inherits="ViewSetup" 
 
 Title="View Setup"
@@ -15,8 +15,10 @@ EnableEventValidation ="false" %>
   
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
 
-<ajaxToolkit:ToolkitScriptManager runat="Server" EnableScriptGlobalization="true"
-        EnableScriptLocalization="true" ID="ScriptManager1" />
+<%-- UPGRADE NOTE (.NET 2.0 -> .NET 4.8): Replaced ajaxToolkit:ToolkitScriptManager with standard asp:ScriptManager for .NET 4.8. --%>
+
+
+<asp:ScriptManager runat="Server" EnableScriptGlobalization="true" EnableScriptLocalization="true" ID="ScriptManager1" />
 
         
     <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
@@ -107,3 +109,4 @@ EnableEventValidation ="false" %>
     
     
 </asp:Content>
+

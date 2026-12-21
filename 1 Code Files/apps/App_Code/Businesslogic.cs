@@ -14,6 +14,7 @@ using System.IO;
 using System.Text.RegularExpressions;
 using RKLib.ExportData;
 
+// UPGRADE NOTE (.NET 2.0 -> .NET 4.8): Reviewed for 4.8 compatibility; no framework-API changes required here, but this depends on RKLib.ExportData.dll in Bin (verify/replace if incompatible).
 public class Businesslogic
 
 {
@@ -104,3 +105,4 @@ public class Businesslogic
     }
 
 }
+
