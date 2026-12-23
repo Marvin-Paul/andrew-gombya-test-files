@@ -27,8 +27,9 @@ public partial class SETTINGS_Default : System.Web.UI.Page
         }
         catch (Exception ex)
         {
+            lblmsg.CssClass = "app-message app-message-error";
             lblmsg.Visible = true;
-            lblmsg.Text = ex.Message;
+            lblmsg.Text = "Sorry, something went wrong. Please try again, and if the problem continues contact support.";
         }
     }
 
@@ -65,8 +66,9 @@ public partial class SETTINGS_Default : System.Web.UI.Page
         }
         catch (Exception ex)
         {
+            lblmsg.CssClass = "app-message app-message-error";
             lblmsg.Visible = true;
-            lblmsg.Text = ex.Message;
+            lblmsg.Text = "Sorry, something went wrong. Please try again, and if the problem continues contact support.";
         }
     }
 
