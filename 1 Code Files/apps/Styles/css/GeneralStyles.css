@@ -1,666 +1,630 @@
-﻿
+﻿/* ============================================================
+   REFERRALS MANAGEMENT SYSTEM - Modern stylesheet
+   (ASP.NET 4.8 refresh: keeps all legacy class names so pages
+   pick up the new look without markup changes)
+   ============================================================ */
 
-/* ######### MASTER PAGE STYLES ######### */
+/* ######### BASE ######### */
 
-body 
-{
-	margin:0;
-	padding:0;
-	border:none;
-	background-color: #f8f8ff; 
+* {
+    box-sizing: border-box;
 }
 
-/* ######### WIDTH ######### */
+body {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: #eef1f5;
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    color: #2f3a46;
+}
 
+input, select, textarea, button {
+    font-family: inherit;
+}
 
-/* ######### CONTENT PLACE HOLDER TABLE ######### */
+/* ######### MASTER PAGE: HEADER ######### */
 
+.app-header {
+    background: linear-gradient(90deg, #0b2e4f 0%, #0070b9 100%);
+    width: 100%;
+    padding: 12px 16px;
+    color: #ffffff;
+}
 
+.app-header-brand {
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    text-align: left;
+    vertical-align: middle;
+    width: 35%;
+}
 
-	
-/* ######### END ######### */	
+.app-header-title {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-align: left;
+    vertical-align: middle;
+    width: 65%;
+}
 
-.ItemSubMenu
-{
-	background-color: Black; 
-	color: Black; 
-	text-align: center;
+/* ######### MASTER PAGE: MENU ######### */
+
+.MenuTable {
+    vertical-align: top;
+    text-align: left;
+    padding: 4px 8px;
+}
+
+.MenuTable td {
+    padding-bottom: 6px;
+    vertical-align: top;
+}
+
+.MenuTable .menu-group {
+    padding-bottom: 5px;
+    vertical-align: top;
+    text-align: center;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #35506b;
+}
+
+.ItemSubMenu {
+    background-color: Black;
+    color: Black;
+    text-align: center;
     font-weight: bold;
     font-style: italic;
     text-transform: uppercase;
 }
 
-.MenuTable
-{
-	VERTICAL-ALIGN: top; 
-	TEXT-ALIGN: left;
-    padding: 0px 6px 0px 6px;
+/* ######### BUTTONS (modern flat) ######### */
+
+.DataEntryFormTableButtons {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    color: #ffffff;
+    background-color: #0070b9;
+    border: 1px solid #0065a8;
+    border-radius: 5px;
+    padding: 8px 18px;
+    margin: 2px;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(16, 42, 67, 0.12);
+    transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.05s ease;
 }
 
-.PageHeaderTable 
-{
-	background-color: #f3efe0;
+.DataEntryFormTableButtons:hover {
+    background-color: #005f9e;
+    box-shadow: 0 2px 6px rgba(16, 42, 67, 0.2);
 }
 
-
-.ThirdTableRow5_FirstTableColumn3_FirstTable
-{
-	background-color: #f3efe0; /* F5F6F8 */
-	WIDTH: 100%;
-	border: solid 1px #dcdcdc; /* 617DA6 f8f8f8*/
+.DataEntryFormTableButtons:active {
+    background-color: #004f84;
+    transform: translateY(1px);
+    box-shadow: none;
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableRow
-{
-	VERTICAL-ALIGN: top;
-	text-align: left;
+.DataEntryFormTableButtons:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 112, 185, 0.3);
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTable
-{
-	WIDTH: 100%;
+.app-btn-secondary {
+    background-color: #f2f5f8;
+    border-color: #d3dbe3;
+    color: #2f3a46;
+    box-shadow: none;
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol1
-{
-	background-color: #5695da;
-	height: 1px;
-}
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol2
-{
-	background-color: #5695da;
-	height: 30px;
-	color: White;
-	font: bold 14px cambria;
-}
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol3
-{
-	background-color: White;
-	height: 3px;
-}
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol4
-{
-	background-color: #5695da;
-	height: 3px;
-	
+.app-btn-secondary:hover {
+    background-color: #e4e9ee;
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5
-{
-
+.app-btn-secondary:active {
+    background-color: #d8dfe6;
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5Table
-{
-	width: 100%;
+.app-btn-secondary:focus {
+    box-shadow: 0 0 0 3px rgba(47, 58, 70, 0.18);
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableSeparator
-{
-	height: 10px;
+/* ######### INPUTS / DROPDOWNS (modern) ######### */
+
+.DataEntryFormTableTextbox,
+.SystemDropdownListOthers,
+.SystemDropdownListOthers2,
+.SystemDropdownListSearchTable {
+    font-size: 13.5px;
+    font-weight: 500;
+    font-family: inherit;
+    color: #2f3a46;
+    background-color: #ffffff;
+    border: 1px solid #c9d2dc;
+    border-radius: 5px;
+    padding: 7px 10px;
+    min-height: 34px;
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol1
-{
-	height: 25px
+.DataEntryFormTableTextbox:focus,
+.SystemDropdownListOthers:focus,
+.SystemDropdownListOthers2:focus,
+.SystemDropdownListSearchTable:focus {
+    outline: none;
+    border-color: #0070b9;
+    box-shadow: 0 0 0 3px rgba(0, 112, 185, 0.15);
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol2
-{
-	VERTICAL-ALIGN: top;
-	text-align: left;
-    font-family: Cambria;
-    color: #333; 
-    font-size: 10pt;
-    font-weight: bold;
+.DataEntryFormTableTextboxView {
+    font-size: 13px;
+    font-family: inherit;
+    background-color: #f5f7f9;
+    border: 1px solid #e1e6ec;
+    border-radius: 5px;
+    padding: 6px 10px;
+    color: #4a5560;
 }
 
-.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol3
-{
-	width: 75%;
-	VERTICAL-ALIGN: top;
-	text-align: left;
+.DataEntryFormTableTextboxWidth {
+    width: 90%;
 }
 
-.ErrorMessageTable
-{
-	width: 100%;	
-}
-.ErrorMessageTableRow1
-{
-    height: 10px;
+.filterControlsWidth {
+    width: 90%;
 }
 
-.loggedInMainTable
-{
-	BORDER-RIGHT: #85b1ee 1px solid; 
-	BORDER-TOP: #85b1ee 1px solid; 
-	BORDER-LEFT: #85b1ee 1px solid; 
-	BORDER-BOTTOM: #85b1ee 1px solid; 
-	PADDING-RIGHT: 2px; 
-	PADDING-LEFT: 4px; 
-	PADDING-TOP: 4px; 
-		
-	WIDTH: 100%; 
-	HEIGHT: 550px; 
-	BACKGROUND-COLOR: ghostwhite;
-	
-	}
-
-.Hysys
-{
-	/* (Arial,Tahoma,Verdana,sans-serif), Algerian Britannic Bold Castellar Wide Latin #e5e6e8 
-
-       italic   normal
- */
-
-    font-family: Britannic Bold;
-    color: #617DA6;
-    font-size: 20pt;
-    font-style: italic;
-    font-weight: bold;
+.CenterTextBoxText {
+    text-align: center;
 }
 
-.Hysys2
-{
-    font-size: 10pt;
-    font-style: normal;
+/* ######### MESSAGES (error / success banners) ######### */
+
+.app-message {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-align: center;
+    margin: 4px auto;
+    max-width: 92%;
+    border: 1px solid transparent;
 }
 
-
-.ErrorMessageTableRow2
-{
-	VERTICAL-ALIGN: top;
-	text-align: center;
-    font-family: Arial,Tahoma,Verdana,sans-serif;
-    color: Red; 
-    font-size: 8pt;
+.app-message-error {
+    background-color: #fdeceb;
+    border-color: #f3c5c2;
+    color: #b3261e;
 }
 
-.ErrorMessageTableRow3
-{
-	height: 10px;
+.app-message-success {
+    background-color: #e7f6ec;
+    border-color: #bfe5cb;
+    color: #177a3e;
 }
 
-.leftnav
-{
-	width: 98%;
+/* ######### MASTER PAGE: CONTENT PANEL ######### */
+
+.loggedInMainTable {
+    border: 1px solid #dfe5ec;
+    padding: 14px 16px;
+    width: 100%;
+    min-height: 550px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(16, 42, 67, 0.06);
+}
+
+.logoutbutton {
+    display: inline-block;
+    padding: 3px 8px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    color: #4a5560;
+}
+
+.leftnav {
+    width: 98%;
     padding: 3px 10px 0px 5px;
-    font-family: Tahoma;
-    font-weight: normal;
-    font-size: 8pt;
+    font-family: inherit;
+    font-size: 12px;
     text-align: left;
     text-decoration: none;
     font-weight: bold;
 }
 
-.leftnav a
-{
-    color: #617DA6;
+.leftnav a { color: #617DA6; }
+.leftnav a:hover { color: #ff9900; }
+
+.Hysys {
+    font-family: inherit;
+    color: #7d8b9a;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 600;
 }
 
-.leftnav a:hover
-{
-    color: #ff9900;
+.Hysys2 {
+    font-size: 12px;
+    font-style: normal;
 }
 
-.logoutbutton
-{
-	
-    padding: 3px 10px 0px 5px;
-    font-family: Tahoma;
-    font-weight: normal;
-    font-size: 8pt;
+/* ######### LOGIN PAGE CARD ######### */
+
+.ThirdTableRow5_FirstTableColumn3_FirstTable {
+    background-color: #ffffff;
+    width: 100%;
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
+    overflow: hidden;
+}
+
+.ThirdTableRow5_FirstTableColumn3_FirstTableRow {
+    vertical-align: top;
     text-align: left;
-    font-weight: bold;
-    color: #617DA6;
-	
-	}
-
-
-/* ######### SITE PAGE HEADER FORM ######### */
-
-.PageHeaderTable
-{
-	
-	border-top: #B1B5B9 1px solid;
-	border-left: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-	border-bottom: #B1B5B9 1px solid;
-	
 }
 
-.PageHeaderTableHeaderRow
-{
-	text-align : left;
-	padding-left: 5px;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTable {
+    width: 100%;
 }
 
-.PageHeaderTableContentRow
-{
-	 text-align : left;
-	 padding: 5px;
-	 height: 20px;
-	 font-size : 8pt;
-     font-family : Arial, Helvetica, sans-serif;
-     font-weight : normal;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol1 {
+    background-color: #5695da;
+    height: 1px;
 }
 
-.PageHeaderSearchTableContentRow
-{
-	 text-align : center;
-	 font-size : 9pt;
-     font-family : Cambria;
-     font-weight : bold;
-     padding: 10px 0px 10px 0px;
-}
-
-.PageHeaderSearchTableContainerTable
-{
-	  width: 100%;
-}
-
-.PageHeaderSearchTableRowSeparator
-{
-	  height: 0px;
-}
-
-/* ######### SITE MAIN ENTRY DATA FORM ######### */
-
-.OuterTableRowSeparators
-{
-	height: 20px;
-}
-
-.DataEntryFormTable
-{
-	border-top: #B1B5B9 1px solid;
-	border-left: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-}
-
-.DataEntryFormTableNew
-{
-	
-/*border-top: #dcdcdc 1px solid; 0F2543 EFEFEF */
-	border-left: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid; 
-	
-	background-color: #f3efe0; /* F5F6F8 dcdcdc f5f5f5 e5e6e8 f3efe0  */
-}
-
-.TableHeader
-{
-	font-family : cambria;
-    font-size : 9pt;
-    font-weight : bold;
-    background-color : #f3efe0;
-    height: 25px;
-    font-weight: bold;
-}
-
-.TableHeaderNew
-{
-	font-family : cambria;
-    font-size : 10pt;
-    font-weight : bold;
-    background-color : #5695da;
-    color : white;
-    height: 25px;
-}
-
-.TableHeaderExtra
-{
-	text-transform: uppercase;
-}
-
-.TableHeaderExtraNew
-{
-	border-color: #5695da; /* b1b5b9*/
-	border-style: solid;
-	border-bottom-width: 0px;
-	border-left-width: 0px;
-	border-right-width: 0px;
-	border-top-width: 0px;
-	
-	text-transform: uppercase;
-}
-
-.DataEntryFormTableHeader
-{
-	 text-align : center;
-}
-
-.DataEntryFormTableColumn1
-{
-	height: 25px;
-	width: 1%;	
-	border-bottom: #B1B5B9 1px solid;
-}
-
-.DataEntryFormTableColumn2
-{
-	width: 25%;	
-	border-bottom: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-	text-align : left;
-    vertical-align: top;
-    font-size : 9pt;
-    font-family : cambria; /* (Arial, Helvetica, sans-serif) */
-    font-weight : normal;
-    padding: 2px 0px 2px 0px;
-}
-
-.DataEntryFormTableColumn2Test
-{
-	height: 25px;
-	width: 12%;
-	
-	border-bottom: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-	text-align : center;
-    vertical-align: middle;
-    font-size : 9pt;
-    font-family : cambria; /* (Arial, Helvetica, sans-serif) */
-    font-weight : normal;
-    padding: 2px 2px 2px 2px;
-}
-
-.DataEntryFormTableColumn2Test1
-{
-	height: 25px;
-	width: 2%;
-	
-	border-bottom: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-	text-align : center;
-    vertical-align: middle;
-    font-size : 9pt;
-    font-family : cambria; /* (Arial, Helvetica, sans-serif) */
-    font-weight : normal;
-    padding: 2px 2px 2px 2px;
-}
-
-.DataEntryFormTableColumn2Test2
-{
-	height: 25px;
-	width: 2%;
-	
-	border-bottom: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-	text-align : center;
-    vertical-align: middle;
-    font-size : 9pt;
-    font-family : cambria; /* (Arial, Helvetica, sans-serif) */
-    font-weight : normal;
-    padding: 2px 2px 2px 2px;
-}
-
-
-.DataEntryFormTableNewTest
-{
-	
-   /* border-top: #dcdcdc 1px solid; 0F2543 EFEFEF */
-	border-left: #B1B5B9 1px solid;
-	/* border-right: #B1B5B9 1px solid; */
-	
-	background-color: #f3efe0; /* F5F6F8 dcdcdc f5f5f5 e5e6e8 f3efe0  */
-}
-
-.DataEntryFormTableColumn3
-{
-	width: 1%;	
-	border-bottom: #B1B5B9 1px solid;
-}
-
-.DataEntryFormTableColumn4
-{
-	width: 70%;	
-	border-bottom: #B1B5B9 1px solid;
-	text-align : left;
-    vertical-align: top;
-    padding: 2px 0px 2px 0px;
-}
-
-.DataEntryFormTableColumn5
-{
-	width: 3%;		
-	border-bottom: #B1B5B9 1px solid;
-	text-align : left;
-    vertical-align: middle;
-}
-
-.DataEntryFormTableButtons
-{
-	font-size : 8pt;
-    font-family : Arial, Helvetica, sans-serif;
-    width: 100px;
-    
-}
-
-.DataEntryFormTableButtonRow
-{
-	text-align : left;
-    vertical-align: middle;
-	Height: 60px;
-	border-bottom: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-}
-
-.DataEntryFormTableButtonRowTable
-{
-	text-align : left;
-    vertical-align: middle;
-	Height: 60px;
-	border-top: #B1B5B9 1px solid;
-	border-bottom: #B1B5B9 1px solid;
-	border-right: #B1B5B9 1px solid;
-}
-
-.DataEntryFormTableTextboxView
-{
-	font-size : 8pt;
-    font-family : Arial, Helvetica, sans-serif;
-    height: 14px;
-    border: #7F9DB9 1px solid;
-    font-weight: bold; 
-    background-color: #f5f5f5;
-    border: #f5f5f5;
-}
-
-.DataEntryFormTableTextbox
-{
-	font-size : 8pt;
-    font-family : Arial, Helvetica, sans-serif;
-    height: 14px;
-    border: #7F9DB9 1px solid;
-    font-weight: bold;  
-    background-color: #f8f8ff; /*LightGoldenrodYellow */
-}
-
-.DataEntryFormTableTextboxWidth
-{
-	width: 90%;
-}
-
-.ViewData
-{
-	background-color: #f5f5f5;
-	border: solid 1px #f5f5f5;
-	width: 98%;
-}
-
-.GridFilters
-{
-	vertical-align : middle; 
-	width: 1%; 
-	text-align: center; 
-}
-
-.SystemDropdownListSearchTable
-{
-	border: #7F9DB9 1px solid;
-	font-size : 8pt;
-    font-family : Arial, Helvetica, sans-serif;
-	height: 17px;
-	font-weight: normal;
-	background-color: #f8f8ff;
-}
-
-.SystemDropdownListOthers
-{
-	border: #7F9DB9 1px solid;
-	height: 17px;
-	font-family: Trebuchet MS, Verdana, Helvetica, sans-serif;
-	font-size: 11px;
-	font-weight: bold;
-	background-color: #f8f8ff;
-}
-
-.filterControlsWidth
-{
-	width: 90%;
-}
-
-.CenterTextBoxText
-{
-	text-align: center;
-	}
-	
-	.TopRedirectTable
-{
-	border-bottom: #B1B5B9 1px solid;
-	border-top: #B1B5B9 1px solid;
-	padding: 3px 0px 3px 0px;
-}
-
-
-
-/* ######### SITE GRID ######### */
-
-.GridHeaderStyle
-{
-    font-family  : Cambria;
-    font-size : 8pt;
-    font-weight : bold;
-    background-color : #0070B9;
-    color : White;
-	vertical-align: middle; 
-	text-align: left;
-	height: 18px;
-	border-color: #e5e6e8;
-	border-style: solid;
-	border-bottom-width: 1px;
-	border-left-width: 0px;
-	border-right-width: 0px;
-	border-top-width: 0px;	
-	
-	VERTICAL-ALIGN: middle; 
-	TEXT-ALIGN: left;
-	height: 18px;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol2 {
+    background-color: #0070b9;
+    height: 30px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
     text-transform: uppercase;
-	
+    padding: 6px 10px;
 }
 
-.GridFooterStyle
-{
-	background-color: #5D7B9D;
-	font-weight : bold;
-	color: White;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol3 {
+    background-color: #ffffff;
+    height: 3px;
 }
 
-.GridEditItemStyle
-{
-	background-color: #999999;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol4 {
+    background-color: #5695da;
+    height: 3px;
 }
 
-.GridSelectedItemStyle
-{
-	background-color: #E2DED6;
-	font-weight : bold;
-	text-decoration: underline;
-	color: #333333;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5Table {
+    width: 100%;
 }
 
-.GridPagerStyle
-{
-	background-color: #284775;
-	color: White;
-	text-align: center;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableSeparator {
+    height: 10px;
 }
 
-.GridItemStyle
-{
-	background-color: White;
-	color: #284775;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol1 {
+    height: 25px;
 }
 
-.GridAlternatingItemStyle
-{
-	background-color: #F7F6F3;
-	color: #333333;
-}
-
-.GridRows
-{
-	font-family: tahoma,sans-serif; 
-    font-size: 8pt;
-    height: 15px;
-    text-align: left;
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol2 {
     vertical-align: top;
+    text-align: left;
+    font-family: inherit;
+    color: #333;
+    font-size: 13px;
+    font-weight: 600;
 }
 
-.GridButtonColumnItemStyle
-{
-	text-decoration: underline;
-	font-size : 8pt;	
+.ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol3 {
+    width: 75%;
+    vertical-align: top;
+    text-align: left;
 }
 
-.UpdatePanelLabel
-{
-	font-family: Cambria;
-    font-size: 12pt;
-	font-weight: bold;
-	color: #002061;	
+/* ######### PAGE HEADER / FILTER BAR ######### */
+
+.PageHeaderTable {
+    background-color: #ffffff;
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    padding: 12px;
 }
 
-/************ ajax calendar ***********************/
+.PageHeaderTableHeaderRow {
+    text-align: left;
+    padding-left: 5px;
+}
+
+.PageHeaderTableContentRow {
+    text-align: left;
+    padding: 5px;
+    height: 20px;
+    font-size: 12px;
+    font-family: inherit;
+    font-weight: normal;
+}
+
+.PageHeaderSearchTableContentRow {
+    text-align: center;
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: 600;
+    padding: 10px 0px 10px 0px;
+}
+
+.PageHeaderSearchTableContainerTable {
+    width: 100%;
+}
+
+.PageHeaderSearchTableRowSeparator {
+    height: 0px;
+}
+
+/* ######### DATA ENTRY FORMS ######### */
+
+.OuterTableRowSeparators {
+    height: 20px;
+}
+
+.DataEntryFormTable {
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.DataEntryFormTableNew,
+.DataEntryFormTableNewTest {
+    background-color: #ffffff;
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(16, 42, 67, 0.06);
+    overflow: hidden;
+}
+
+.Width85 {
+    width: 85%;
+}
+
+.TableHeader {
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    background-color: #f0f3f7;
+    height: 25px;
+}
+
+.TableHeaderNew {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background-color: #0070b9;
+    color: #ffffff;
+    padding: 10px 12px;
+}
+
+.TableHeaderExtra,
+.TableHeaderExtraNew {
+    text-transform: uppercase;
+}
+
+.TableHeaderExtraNew {
+    border: none;
+}
+
+.DataEntryFormTableHeader {
+    text-align: center;
+}
+
+.DataEntryFormTableColumn1,
+.DataEntryFormTableColumn3,
+.DataEntryFormTableColumn5 {
+    width: 3%;
+    border-bottom: 1px solid #e7ebf0;
+}
+
+.DataEntryFormTableColumn2 {
+    width: 25%;
+    border-bottom: 1px solid #e7ebf0;
+    border-right: 1px solid #e7ebf0;
+    text-align: left;
+    vertical-align: middle;
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: 600;
+    color: #2f3a46;
+    background-color: #f7f9fb;
+    padding: 8px 10px;
+}
+
+.DataEntryFormTableColumn2Test {
+    height: 25px;
+    width: 12%;
+    border-bottom: 1px solid #e7ebf0;
+    border-right: 1px solid #e7ebf0;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: normal;
+    padding: 2px;
+}
+
+.DataEntryFormTableColumn2Test1,
+.DataEntryFormTableColumn2Test2 {
+    height: 25px;
+    width: 2%;
+    border-bottom: 1px solid #e7ebf0;
+    border-right: 1px solid #e7ebf0;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 13px;
+    font-family: inherit;
+    font-weight: normal;
+    padding: 2px;
+}
+
+.DataEntryFormTableColumn4 {
+    width: 70%;
+    border-bottom: 1px solid #e7ebf0;
+    text-align: left;
+    vertical-align: middle;
+    padding: 6px 10px;
+}
+
+.DataEntryFormTableButtonRow,
+.DataEntryFormTableButtonRowTable {
+    text-align: left;
+    vertical-align: middle;
+    height: 60px;
+    border-bottom: 1px solid #e7ebf0;
+    border-right: 1px solid #e7ebf0;
+}
+
+.DataEntryFormTableButtonRowTable {
+    border-top: 1px solid #e7ebf0;
+}
+
+.ViewData {
+    background-color: #f5f7f9;
+    border: 1px solid #e1e6ec;
+    border-radius: 5px;
+    width: 98%;
+}
+
+.GridFilters {
+    vertical-align: middle;
+    width: 1%;
+    text-align: center;
+}
+
+.TopRedirectTable {
+    border-bottom: 1px solid #dfe5ec;
+    border-top: 1px solid #dfe5ec;
+    padding: 3px 0px 3px 0px;
+}
+
+/* ######### DATA GRID ######### */
+
+.GridHeaderStyle {
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    background-color: #0070b9;
+    color: #ffffff;
+    vertical-align: middle;
+    text-align: left;
+    padding: 9px 10px;
+    text-transform: uppercase;
+}
+
+.GridFooterStyle {
+    background-color: #5d7b9d;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.GridEditItemStyle {
+    background-color: #999999;
+}
+
+.GridSelectedItemStyle {
+    background-color: #e2ded6;
+    font-weight: bold;
+    text-decoration: underline;
+    color: #333333;
+}
+
+.GridPagerStyle {
+    background-color: #284775;
+    color: #ffffff;
+    text-align: center;
+    padding: 7px 10px;
+}
+
+.GridItemStyle,
+.GridAlternatingItemStyle {
+    background-color: #ffffff;
+    color: #2f3a46;
+    padding: 8px 10px;
+    border-bottom: 1px solid #e8edf2;
+    font-size: 13px;
+}
+
+.GridAlternatingItemStyle {
+    background-color: #f7f9fb;
+}
+
+.GridItemStyle:hover,
+.GridAlternatingItemStyle:hover {
+    background-color: #eaf4fc;
+}
+
+.GridRows {
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.GridButtonColumnItemStyle {
+    text-decoration: underline;
+    font-size: 12px;
+}
+
+.UpdatePanelLabel {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    color: #002061;
+}
+
+/* ######### AJAX CALENDAR ######### */
 
 .MyCalendar .ajax__calendar_container {
-    border:1px solid #646464;
-    background-color: lemonchiffon;
-    color: blue;
+    border: 1px solid #c9d2dc;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #2f3a46;
+    box-shadow: 0 4px 12px rgba(16, 42, 67, 0.15);
 }
+
+.MyCalendar .ajax__calendar_title,
+.MyCalendar .ajax__calendar_days,
+.MyCalendar .ajax__calendar_months,
+.MyCalendar .ajax__calendar_years {
+    color: #0070b9;
+    font-weight: 600;
+}
+
 .MyCalendar .ajax__calendar_other .ajax__calendar_day,
 .MyCalendar .ajax__calendar_other .ajax__calendar_year {
-    color: black;
+    color: #a8b3bd;
 }
+
 .MyCalendar .ajax__calendar_hover .ajax__calendar_day,
 .MyCalendar .ajax__calendar_hover .ajax__calendar_month,
 .MyCalendar .ajax__calendar_hover .ajax__calendar_year {
-    color: black;
+    color: #005f9e;
 }
+
 .MyCalendar .ajax__calendar_active .ajax__calendar_day,
 .MyCalendar .ajax__calendar_active .ajax__calendar_month,
 .MyCalendar .ajax__calendar_active .ajax__calendar_year {
-    color: black;
-    font-weight:bold;
+    color: #ffffff;
+    background-color: #0070b9;
+    font-weight: 700;
+    border-radius: 3px;
 }
-
-
-
-
-/* ######### OTHER STUFF ######### */
-
-
-
-
-
-
-
-
-	
-
-
-	
-	
