@@ -33,7 +33,7 @@ public partial class AddSetUp : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -103,7 +103,7 @@ public partial class AddSetUp : System.Web.UI.Page
         }
 
         ClearControls();
-        bll.Message("Setup Saved Successfuylly", false, Master, 1, true);
+        bll.Message("Setup saved successfully", false, Master, 1, true);
 
     }
 
@@ -126,7 +126,7 @@ public partial class AddSetUp : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
