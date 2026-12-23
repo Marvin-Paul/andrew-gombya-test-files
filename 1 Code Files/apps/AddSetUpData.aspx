@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" 
+<%@ Page Language="C#" MasterPageFile="~/MasterPage.master" 
 
 AutoEventWireup="true" CodeFile="AddSetUpData.aspx.cs" Inherits="AddSetUp" 
 Title="Add SetUp" 
@@ -32,12 +32,12 @@ EnableEventValidation ="false" %>
                             <td class="DataEntryFormTableColumn1">
                             </td>
                             <td class="DataEntryFormTableColumn2">
-                                SetUp Category</td>
+                                Setup Category</td>
                             <td class="DataEntryFormTableColumn3">
                             </td>
                             <td class="DataEntryFormTableColumn4">
                                 <asp:DropDownList ID="cboSetupType" runat="server" CssClass="SystemDropdownListOthers2 DataEntryFormTableTextboxWidth"
-                                    OnDataBound="cboSetupType_DataBound" Width="90%" Font-Bold="True">
+                                    OnDataBound="cboSetupType_DataBound" Width="90%">
                                 </asp:DropDownList></td>
                             <td class="DataEntryFormTableColumn5">
                             </td>
@@ -50,7 +50,7 @@ EnableEventValidation ="false" %>
                             <td class="DataEntryFormTableColumn3">
                             </td>
                             <td class="DataEntryFormTableColumn4">
-                                <asp:TextBox ID="txtName" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" Height="20px"></asp:TextBox>
+                                <asp:TextBox ID="txtName" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth"></asp:TextBox>
                             </td>
                             <td class="DataEntryFormTableColumn5">
                                 &nbsp;</td>
@@ -63,8 +63,8 @@ EnableEventValidation ="false" %>
                             <td class="DataEntryFormTableColumn3">
                             </td>
                             <td class="DataEntryFormTableColumn4" style="padding-bottom: 15px; padding-top: 30px">
-                                <asp:Button ID="btnSave" runat="server" CssClass="DataEntryFormTableButtons" Font-Bold="True"
-                                    Text="SAVE" Width="110px" OnClick="btnSave_Click" Height="25px" /></td>
+                                <asp:Button ID="btnSave" runat="server" CssClass="DataEntryFormTableButtons"
+                                    Text="SAVE" Width="110px" OnClick="btnSave_Click" /></td>
                             <td class="DataEntryFormTableColumn5">
                             </td>
                         </tr>
