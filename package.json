@@ -1,0 +1,9 @@
+{
+  "name": "referrals-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ASP.NET 4.8 WebForms referrals management system backed by SQLite",
+  "scripts": {
+    "dev": ".\\dev.cmd"
+  }
+}
