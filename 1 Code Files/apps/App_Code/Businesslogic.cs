@@ -22,28 +22,30 @@ public class Businesslogic
 
     public void Message(string GetMessage, bool ColorRed, MasterPage M, int Nesting, bool ShowMessage)
     {
-        try
+        Label msg;
+        if (Nesting == 1) { msg = (Label)M.FindControl("lblmsg"); } else { msg = (Label)M.Master.FindControl("lblmsg"); }
+
+        if (msg == null) { return; }
+
+        if (ShowMessage == true)
         {
-            Label msg;
-            if (ShowMessage == true)
-            {
-                if (Nesting == 1) { msg = (Label)M.FindControl("lblmsg"); } else { msg = (Label)M.Master.FindControl("lblmsg"); }
-                msg.Visible = true;
-                if (ColorRed == true) { msg.ForeColor = System.Drawing.Color.Red; msg.Font.Bold = true; }
-                else { msg.ForeColor = System.Drawing.Color.Blue; msg.Font.Bold = true; }
-                msg.Text = "MESSAGE:  ............" + GetMessage + "............";
-            }
-            else
-            {
-                if (Nesting == 1) { msg = (Label)M.FindControl("lblmsg"); } else { msg = (Label)M.Master.FindControl("lblmsg"); }
-                msg.Visible = false;
-                msg.Text = "";
-            }
+            msg.Text = GetMessage;
+            msg.CssClass = ColorRed ? "app-message app-message-error" : "app-message app-message-success";
+            msg.Visible = true;
         }
-        catch (Exception ex)
+        else
         {
-            throw ex;
+            msg.Visible = false;
+            msg.Text = "";
         }
+    }
+
+    // UPGRADE NOTE (.NET 4.8): friendly error handling - shows a user-safe message instead of
+    // leaking raw exception text (connection strings, SQL errors, stack details) to the screen.
+    public void Message(Exception ex, MasterPage M, int Nesting)
+    {
+        // TODO: log ex.ToString() to a log file / event log here.
+        Message("Sorry, something went wrong while processing your request. Please try again, and if the problem continues contact support.", true, M, Nesting, true);
     }
 
     public DateTime Returnstartingdate(string date)
