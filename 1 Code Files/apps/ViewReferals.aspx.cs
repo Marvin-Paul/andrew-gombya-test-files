@@ -27,7 +27,7 @@ public partial class ViewReferals : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -83,7 +83,7 @@ public partial class ViewReferals : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -95,7 +95,7 @@ public partial class ViewReferals : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
