@@ -1,11 +1,12 @@
 <%@ Page Language="C#" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="SETTINGS_Default" %>
 
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html>
 
-<html xmlns="http://www.w3.org/1999/xhtml" >
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-
-           <title> DEMO SYSTEM </title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>REFERRALS MANAGEMENT SYSTEM - LOGIN</title>
            
 
     
@@ -54,9 +55,8 @@
                                                 </tr>
                                                 <tr>
                                                     <td>
-                                                                                            <asp:Label ID="lblmsg" runat="server" CssClass="logoutbutton" Font-Bold="True" ForeColor="Red"
-                                                                                                Text="SYSTEM ERROR..................Cannot Connect to Remote Database....................."
-                                                                                                Visible="False" Font-Names="Cambria" Font-Size="12pt"></asp:Label></td>
+                                                                                            <asp:Label ID="lblmsg" runat="server" CssClass="app-message app-message-error"
+                                                                                                Visible="False"></asp:Label></td>
                                                 </tr>
                                                 <tr>
                                                     <td style="height: 8px">
@@ -153,9 +153,9 @@
                                                                                                                                     <tr>
                                                                                                                                         <td class="ThirdTableRow5_FirstTableColumn3_FirstTableSecondTableCol5TableCol1" 
                                                                                                                                             colspan="3" style="text-align: center">
-                                                                                                                                            <asp:Button ID="btnLogin" runat="server" CssClass="DataEntryFormTableButtons" Font-Bold="True"
-                                                                                                                                                Height="45px" OnClick="btnLogin_Click" Text="START SYSTEM DEMO" 
-                                                                                                                                                Width="75%" Font-Size="12pt" />
+                                                                                                                                            <asp:Button ID="btnLogin" runat="server" CssClass="DataEntryFormTableButtons"
+                                                                                                                                                OnClick="btnLogin_Click" Text="START SYSTEM DEMO"
+                                                                                                                                                Width="75%" />
                                                                                                                                         </td>
                                                                                                                                     </tr>
                                                                                                                                     <tr>
