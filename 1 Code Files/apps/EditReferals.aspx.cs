@@ -27,7 +27,7 @@ public partial class EditReferals : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -83,7 +83,7 @@ public partial class EditReferals : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -91,18 +91,20 @@ public partial class EditReferals : System.Web.UI.Page
     {
         try
         {
-            string code = e.Item.Cells[1].Text;
+            // SQLite change: Serial is the first column of the grid now.
+            string code = e.Item.Cells[0].Text;
             Response.Redirect("./AddReferral.aspx?transfereid=" + code, false);
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
     protected void DataGrid1_ItemDataBound(object sender, DataGridItemEventArgs e)
     {
-        e.Item.Cells[1].Visible = false;
+        // SQLite change: hide the Serial column (first column).
+        e.Item.Cells[0].Visible = false;
     }
 
     #endregion
