@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Report Severality Count" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="ReportSeveralityCount.aspx.cs"
+<%@ Page Title="Report - Severity Count" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="ReportSeveralityCount.aspx.cs"
 
  Inherits="ReportSeveralityCount"
  
@@ -31,13 +31,13 @@ EnableEventValidation ="false" %>
                 <table border="0" cellpadding="0" cellspacing="0" style="width: 100%">
                     <tr>
                         <td style="padding-bottom: 15px; vertical-align: top; text-align: center; font-weight: bold; font-size: 16pt;">
-                            REPORT - SEVERALITY COUNT</td>
+                            REPORT - SEVERITY COUNT</td>
                     </tr>
                     <tr>
                         <td style="padding-bottom: 15px; vertical-align: top; text-align: center; font-weight: bold; font-size: 16pt;">
                             <table align ="center" cellpadding="0" cellspacing="0" 
                                 
-                                style="width: 80%; font-weight: bold; font-size: 11pt; font-family: cambria;" 
+                                style="width: 80%;"
                                 class="PageHeaderTable ">
                                 <tr>
                                     <td style="vertical-align: middle; text-align: center; width: 25%">
@@ -51,9 +51,7 @@ EnableEventValidation ="false" %>
                                 </tr>
                                 <tr>
                                     <td style="vertical-align: middle; text-align: center; width: 25%">
-                            <asp:TextBox ID="txtDateFrom" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth"
-                             Font-Size="11pt" 
-                                        Height="25px" Font-Bold="True" ></asp:TextBox>
+                            <asp:TextBox ID="txtDateFrom" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ></asp:TextBox>
                                         
                                          <ajaxToolkit:CalendarExtender ID="CalendarExtender1" runat="server" 
                                                                              CssClass="MyCalendar" Enabled="True" Format="MMMM d, yyyy" 
@@ -64,9 +62,7 @@ EnableEventValidation ="false" %>
                                         
                                         </td>
                                     <td style="vertical-align: middle; text-align: center; width: 25%">
-                            <asp:TextBox ID="txtDateTo" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth"
-                             Font-Size="11pt" 
-                                        Height="25px" Font-Bold="True" ></asp:TextBox>
+                            <asp:TextBox ID="txtDateTo" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ></asp:TextBox>
                                         
                                          <ajaxToolkit:CalendarExtender ID="txtDateTo_CalendarExtender" runat="server" 
                                                                              CssClass="MyCalendar" Enabled="True" Format="MMMM d, yyyy" 
@@ -78,9 +74,8 @@ EnableEventValidation ="false" %>
                                         </td>
                                     <td style="vertical-align: middle; text-align: center; width: 25%">
                                     <asp:DropDownList ID="cboSevere" runat="server" 
-                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" 
-                                        Height="25px" Font-Size="10pt">
-                                        <asp:ListItem Value="0">---- ALL  --------</asp:ListItem>
+                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth">
+                                        <asp:ListItem Value="0">-- All --</asp:ListItem>
                                         <asp:ListItem>MILD</asp:ListItem>
                                         <asp:ListItem>MODERATE </asp:ListItem>
                                         <asp:ListItem>SEVERE</asp:ListItem>
@@ -88,8 +83,7 @@ EnableEventValidation ="false" %>
                                     </td>
                                     <td style="vertical-align: middle; text-align: center; width: 25%">
                                         <asp:Button ID="btnSearch" runat="server" 
-                CssClass="DataEntryFormTableButtons" Font-Bold="True"
-                Height="30px" OnClick="btnSearch_Click" Text="SEARCH" Width="150px" />
+                CssClass="DataEntryFormTableButtons" OnClick="btnSearch_Click" Text="SEARCH" Width="150px" />
                                     </td>
                                 </tr>
                                 <tr>
@@ -108,7 +102,7 @@ EnableEventValidation ="false" %>
                                             OnSelectedIndexChanged="rbnExport_SelectedIndexChanged" 
                                             RepeatDirection="Horizontal" Visible="False" Width="85%">
                                             <asp:ListItem Value="1">Export To Excel</asp:ListItem>
-                                            <asp:ListItem Value="2">Dont Export</asp:ListItem>
+                                            <asp:ListItem Value="2">Don't Export</asp:ListItem>
                                         </asp:RadioButtonList>
                                     </td>
                                 </tr>
@@ -117,20 +111,15 @@ EnableEventValidation ="false" %>
                     </tr>
                     <tr>
                         <td style="vertical-align: top; text-align: center;">
-                            <table align="center" 
-                                
-                                
-                                
-                                style="border-right: #b1b5b9 1px solid; border-top: #b1b5b9 1px solid;
-                                border-left: #b1b5b9 1px solid; width: 60%; border-bottom: #b1b5b9 1px solid">
+                            <table align="center" class="PageHeaderTable" style="width: 60%">
                                 <tr>
                                     <td style="vertical-align: top; text-align: left">
                                     
                                         <asp:DataGrid ID="DataGrid1" runat="server" CellPadding="4" ForeColor="#333333" GridLines="None"
                                             Width="100%" OnItemCommand="DataGrid1_ItemCommand" OnItemDataBound="DataGrid1_ItemDataBound">
                                             
-                                            <ItemStyle CssClass="GridItemStyle GridRows" Font-Size ="10pt" />
-                                            <AlternatingItemStyle CssClass="GridAlternatingItemStyle GridRows" Font-Size ="10pt" />
+                                            <ItemStyle CssClass="GridItemStyle GridRows" />
+                                            <AlternatingItemStyle CssClass="GridAlternatingItemStyle GridRows" />
                                             <HeaderStyle CssClass="GridHeaderStyle" />
                                             <PagerStyle CssClass="GridPagerStyle" />
                                             
