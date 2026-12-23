@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Add Referral" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="AddReferral.aspx.cs" 
+<%@ Page Title="Add Referral" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="AddReferral.aspx.cs" 
 
 
 Inherits="AddReferral"
@@ -49,9 +49,7 @@ EnableEventValidation ="false" %>
                                 <td class="DataEntryFormTableColumn3">
                                     &nbsp;</td>
                                 <td class="DataEntryFormTableColumn4">
-                            <asp:TextBox ID="txtEmployeeID" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth"
-                             Font-Size="11pt" 
-                                        Height="25px" Font-Bold="True" ></asp:TextBox>
+                            <asp:TextBox ID="txtEmployeeID" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ></asp:TextBox>
                                         
                                         
                                          
@@ -69,8 +67,7 @@ EnableEventValidation ="false" %>
                                     &nbsp;</td>
                                 <td class="DataEntryFormTableColumn4">
                                     <asp:DropDownList ID="cboEmployee" runat="server" 
-                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" 
-                                        Height="25px" Font-Size="10pt" ondatabound="cboEmployee_DataBound">
+                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ondatabound="cboEmployee_DataBound">
                                     </asp:DropDownList>
                                 </td>
                                 <td class="DataEntryFormTableColumn5" style="width: 3%">
@@ -85,8 +82,7 @@ EnableEventValidation ="false" %>
                                     &nbsp;</td>
                                 <td class="DataEntryFormTableColumn4">
                                     <asp:DropDownList ID="cboMedicalPersonnel" runat="server" 
-                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" 
-                                        Height="25px" Font-Size="10pt" ondatabound="cboMedicalPersonnel_DataBound">
+                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ondatabound="cboMedicalPersonnel_DataBound">
                                     </asp:DropDownList>
                                 </td>
                                 <td class="DataEntryFormTableColumn5" style="width: 3%">
@@ -100,9 +96,7 @@ EnableEventValidation ="false" %>
                                 <td class="DataEntryFormTableColumn3">
                                     &nbsp;</td>
                                 <td class="DataEntryFormTableColumn4">
-                            <asp:TextBox ID="txtDate" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth"
-                             Font-Size="11pt" 
-                                        Height="25px" Font-Bold="True" ></asp:TextBox>
+                            <asp:TextBox ID="txtDate" runat="server" CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ></asp:TextBox>
                                         
                                          <ajaxToolkit:CalendarExtender ID="CalendarExtender1" runat="server" 
                                                                              CssClass="MyCalendar" Enabled="True" Format="MMMM d, yyyy" 
@@ -123,8 +117,7 @@ EnableEventValidation ="false" %>
                                     &nbsp;</td>
                                 <td class="DataEntryFormTableColumn4">
                                     <asp:DropDownList ID="cboHospital" runat="server" 
-                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" 
-                                        Height="25px" Font-Size="10pt" ondatabound="cboHospital_DataBound">
+                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" ondatabound="cboHospital_DataBound">
                                     </asp:DropDownList>
                                 </td>
                                 <td class="DataEntryFormTableColumn5" style="width: 3%">
@@ -139,9 +132,8 @@ EnableEventValidation ="false" %>
                                     &nbsp;</td>
                                 <td class="DataEntryFormTableColumn4">
                                     <asp:DropDownList ID="cboSevere" runat="server" 
-                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth" 
-                                        Height="25px" Font-Size="10pt">
-                                        <asp:ListItem Value="0">---- Select --------</asp:ListItem>
+                                        CssClass="DataEntryFormTableTextbox DataEntryFormTableTextboxWidth">
+                                        <asp:ListItem Value="0">-- Select --</asp:ListItem>
                                         <asp:ListItem>MILD</asp:ListItem>
                                         <asp:ListItem>MODERATE </asp:ListItem>
                                         <asp:ListItem>SEVERE</asp:ListItem>
@@ -159,8 +151,7 @@ EnableEventValidation ="false" %>
     <tr>
         <td style="vertical-align: middle; text-align: center; padding-top: 30px; padding-bottom: 50px;">
             &nbsp;<asp:Button ID="btnSave" runat="server" 
-                CssClass="DataEntryFormTableButtons" Font-Bold="True"
-                Height="30px" OnClick="btnSave_Click" Text="SUBMIT" Width="150px" />
+                CssClass="DataEntryFormTableButtons" OnClick="btnSave_Click" Text="SUBMIT" Width="150px" />
             &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;
            
             </td>
