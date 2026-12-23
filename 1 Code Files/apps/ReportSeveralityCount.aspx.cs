@@ -27,7 +27,7 @@ public partial class ReportSeveralityCount : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -94,7 +94,7 @@ public partial class ReportSeveralityCount : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -106,7 +106,7 @@ public partial class ReportSeveralityCount : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -131,7 +131,7 @@ public partial class ReportSeveralityCount : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            Message(ex.Message, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
