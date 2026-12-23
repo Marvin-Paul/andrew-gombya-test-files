@@ -41,7 +41,9 @@ public partial class MasterPage : System.Web.UI.MasterPage
         }
         catch (Exception ex)
         {
-            lblmsg.Text = ex.Message;
+            lblmsg.CssClass = "app-message app-message-error";
+            lblmsg.Visible = true;
+            lblmsg.Text = "Sorry, something went wrong. Please try again, and if the problem continues contact support.";
         }
     }
 
@@ -56,7 +58,9 @@ public partial class MasterPage : System.Web.UI.MasterPage
         }
         catch (Exception ex)
         {
-            lblmsg.Text = ex.Message;
+            lblmsg.CssClass = "app-message app-message-error";
+            lblmsg.Visible = true;
+            lblmsg.Text = "Sorry, something went wrong. Please try again, and if the problem continues contact support.";
         }
     }
 
