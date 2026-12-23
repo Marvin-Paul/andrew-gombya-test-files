@@ -44,7 +44,7 @@ public partial class AddReferral : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
@@ -97,27 +97,27 @@ public partial class AddReferral : System.Web.UI.Page
     {
         if (txtEmployeeID.Text.Trim() == "")
         {
-            bll.Message("Please Enter the Employee ID", true, Master, 1, true); 
+            bll.Message("Please enter the Employee ID", true, Master, 1, true);
         }
         else if (txtDate.Text.Trim() == "")
         {
-            bll.Message("Please Enter the Date", true, Master, 1, true); 
+            bll.Message("Please enter the date of referral", true, Master, 1, true);
         }
         else if (cboEmployee.SelectedValue  == "0")
         {
-            bll.Message("Please Select the Employee Name", true, Master, 1, true); 
+            bll.Message("Please select the Employee Name", true, Master, 1, true);
         }
         else if (cboHospital.SelectedValue == "0")
         {
-            bll.Message("Please Select the cboHospital", true, Master, 1, true);
+            bll.Message("Please select a Hospital", true, Master, 1, true);
         }
         else if (cboMedicalPersonnel.SelectedValue == "0")
         {
-            bll.Message("Please Select the Medical-Personnel", true, Master, 1, true);
+            bll.Message("Please select the Medical Personnel", true, Master, 1, true);
         }
         else if (cboSevere.SelectedValue == "0")
         {
-            bll.Message("Please Select the severity of the complication ", true, Master, 1, true);
+            bll.Message("Please select the severity of the complication", true, Master, 1, true);
         }
         else
         {
@@ -144,7 +144,7 @@ public partial class AddReferral : System.Web.UI.Page
                               cboHospital.Text.Trim(), cboSevere.SelectedValue);
         }
 
-        bll.Message("Referral Saved Successfuylly", false, Master, 1, true);
+        bll.Message("Referral saved successfully", false, Master, 1, true);
 
         lblSave.Text = "save";
 
@@ -181,7 +181,7 @@ public partial class AddReferral : System.Web.UI.Page
         }
         catch (Exception ex)
         {
-            bll.Message(ex.Message, true, Master, 1, true);
+            bll.Message(ex, Master, 1);
         }
     }
 
