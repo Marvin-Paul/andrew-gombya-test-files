@@ -1,6 +1,9 @@
 # Local browser/test artifacts
 .playwright-mcp/
 
+# Local development script
+dev.cmd
+
 # Visual Studio user-specific settings
 *.suo
 
